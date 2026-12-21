@@ -442,8 +442,6 @@
 			"type": "rb"
 		},
 		{
-  "type": "extra",
-  "sources": [
     {
       "ids": ["fnfestival"],
       "names": {
