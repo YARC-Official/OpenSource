@@ -440,6 +440,18 @@
 			},
 			"icon": "gdrbdlc",
 			"type": "rb"
-		}
-	]
+		},
+		{
+  "type": "extra",
+  "sources": [
+    {
+      "ids": ["fnfestival"],
+      "names": {
+        "en-US": "Fortnite Festival"
+      },
+      "icon": "fnfestival",
+      "type": "custom"
+    }
+  ]
 }
+
