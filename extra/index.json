@@ -1495,6 +1495,16 @@
 			},
 			"icon": "rbee",
 			"type": "custom"
-		}
+		},
+		{
+    		"ids": [ "fnfestival" ],
+			"names": {
+				"en-US": "Fortnite Festival"
+			},
+			"icon": "fnfestival",
+			"type": "custom"
+			­­­}
 	]
 }
+	
+
