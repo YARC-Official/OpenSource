@@ -962,6 +962,14 @@
 			"type": "custom"
 		},
 		{
+			"ids": [ "st" ],
+			"names": {
+				"en-US": "Stage Tour"
+			},
+			"icon": "st",
+			"type": "custom"
+		},
+		{
 			"ids": [ "finnish" ],
 			"names": {
 				"en-US": "Suomibiisit"
