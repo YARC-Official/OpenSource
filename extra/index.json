@@ -1455,6 +1455,22 @@
 		    "type": "custom"
 		},
 		{
+		    "ids": [ "lanebreakersbonus" ],
+		    "names": {
+		        "en-US": "Lane Breakers Bonus"
+		    },
+		    "icon": "lanebreakers",
+		    "type": "custom"
+		},
+		{
+		    "ids": [ "lanebreakersdlc" ],
+		    "names": {
+		        "en-US": "Lane Breakers DLC"
+		    },
+		    "icon": "lanebreakersdlc",
+		    "type": "custom"
+		},
+		{
 			"ids": [ "emotion" ],
 			"names": {
 				"en-US": "Emotional Rollercoaster"
