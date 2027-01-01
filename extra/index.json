@@ -1511,6 +1511,14 @@
 			},
 			"icon": "rbee",
 			"type": "custom"
+		},
+		{
+    		"ids": [ "soundsystem" ],
+			"names": {
+				"en-US": "Sound System"
+			},
+			"icon": "soundsystem",
+			"type": "game"
 		}
 	]
 }
