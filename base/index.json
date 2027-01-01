@@ -12,9 +12,17 @@
 		{
 			"ids": [ "yarg" ],
 			"names": {
-				"en-US": "YARG"
+				"en-US": "YARG Setlist"
 			},
 			"icon": "yarg",
+			"type": "game"
+		},
+		{
+			"ids": [ "yarg2" ],
+			"names": {
+				"en-US": "YARG Setlist 2"
+			},
+			"icon": "yarg2",
 			"type": "game"
 		},
 		{
